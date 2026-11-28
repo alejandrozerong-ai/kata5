@@ -16,7 +16,7 @@ import java.util.Map;
 
 public final class Webservice {
 
-    private static final String SERVICE_NAME = "fibonacco_service_v1";
+    private static final String SERVICE_NAME = "fibonacci_service_v1";
     private final String id;
     private final String host;
     private final int port;
