@@ -8,7 +8,7 @@ import java.net.http.HttpResponse;
 import java.time.Duration;
 
 public class Main {
-    private static final String BASE_URL = "https://localhost:8080";
+    private static final String BASE_URL = "http://localhost:8080";
 
     public static void main(String[] args) throws IOException, InterruptedException {
         try (HttpClient client = HttpClient.newBuilder()
