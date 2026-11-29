@@ -12,9 +12,6 @@
         <module>fibonacci-service</module>
         <module>primes-service</module>
         <module>load-balancer-client</module>
-        <module>fibonacci-service</module>
-        <module>load-balancer-client</module>
-        <module>primes-service</module>
     </modules>
 
     <properties>
